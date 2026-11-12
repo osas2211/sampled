@@ -72,9 +72,9 @@ export const UserProfile = () => {
             <p className="text-[17px] font-semibold">{user_samples?.length}</p>
           </div>
           <div>
-            <p className="text-sm text-white/80">Earnings</p>
+            <p className="text-sm text-white/80">Earnings (testnet)</p>
             <p className="text-[17px] font-semibold">
-              {stroopsToXlm(earnings ?? 0)} USDC
+              {stroopsToXlm(earnings ?? 0)} Test USDC
             </p>
           </div>
           <div>

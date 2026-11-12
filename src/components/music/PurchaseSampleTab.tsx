@@ -80,14 +80,14 @@ export const PurchaseSampleTab = ({ sample }: { sample: Sample }) => {
           <p className="md:text-lg">Purchase</p>
         </div>
         <p>
-          <span className="text-grey-300">Balance:</span> {usdc} USDC
+          <span className="text-grey-300">Balance:</span> {usdc} Test USDC
         </p>
       </div>
 
       <div className="flex gap-2 items-center">
         <Avatar src="/favicon.ico" />
         <p className="text-lg md:text-xl">
-          Price: {stroopsToXlm(sample?.price)} USDC
+          Price: {stroopsToXlm(sample?.price)} Test USDC
         </p>
         {isSeller ? (
           <p className="bg-primary p-1 px-2 text-xs rounded-full text-black">

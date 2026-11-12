@@ -501,7 +501,7 @@ const UploadUI: React.FC<UploadUIProps> = ({ platformFeePercentage = 10 }) => {
                         handleInputChange("price", e.target.value)
                       }
                     />
-                    <span className="price-currency">USDC</span>
+                    <span className="price-currency">Test USDC</span>
                   </div>
                   {errors.price && (
                     <div className="error-text">{errors.price}</div>
@@ -565,8 +565,10 @@ const UploadUI: React.FC<UploadUIProps> = ({ platformFeePercentage = 10 }) => {
                     <div className="stat-value">{platformFeePercentage}%</div>
                   </div>
                   <div className="stat-card">
-                    <div className="stat-label">You Earn</div>
-                    <div className="stat-value">{calculateEarnings()} USDC</div>
+                    <div className="stat-label">You Receive</div>
+                    <div className="stat-value">
+                      {calculateEarnings()} Test USDC
+                    </div>
                   </div>
                 </div>
               </div>

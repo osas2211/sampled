@@ -33,7 +33,7 @@ export const WithdrawEarningsModal = () => {
         // Refetch purchase status
         toast.success("Success", {
           className: "!bg-primary !border-0",
-          description: "Earnings withdrawn successfully!",
+          description: "Test funds withdrawn successfully!",
           duration: 5000,
           icon: <BsCheckCircleFill />,
           action: (
@@ -56,7 +56,7 @@ export const WithdrawEarningsModal = () => {
     <div>
       <Modal
         open={openModal}
-        title={<p className="font-normal underline">Withdraw earnings</p>}
+        title={<p className="font-normal underline">Withdraw test funds</p>}
         okText={"Withdraw"}
         onOk={handleWithdraw}
         onCancel={() => setOpenModal(false)}
@@ -76,14 +76,14 @@ export const WithdrawEarningsModal = () => {
             <p>Amount to withdraw:</p>
             <div className="flex items-center gap-2 mt-2">
               <Avatar src="/favicon.ico" size={24} />
-              <p className="text-lg">{stroopsToXlm(earnings || 0)} USDC</p>
+              <p className="text-lg">{stroopsToXlm(earnings || 0)} Test USDC</p>
             </div>
           </div>
           <div className="bg-amber-500/10 p-3 rounded-lg">
             <p className="text-amber-500 text-sm">
-              Please ensure you have full access to this wallet before
-              withdrawing the earnings on your end. This action cannot be
-              undone.
+              Testnet only: these funds have no real-world value. Please ensure
+              you have full access to this wallet before withdrawing. This
+              action cannot be undone.
             </p>
           </div>
         </div>
@@ -98,7 +98,7 @@ export const WithdrawEarningsModal = () => {
           type="primary"
           onClick={() => setOpenModal(true)}
         >
-          Withdraw Earnings
+          Withdraw Test Funds
         </Button>
       )}
     </div>

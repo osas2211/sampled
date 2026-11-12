@@ -452,19 +452,19 @@ export const WaitlistCompleted = () => {
             </p>
             <p className="text-grey-300 mt-3 text-sm leading-relaxed">
               <span className="text-primary">Layer 1 (B2B):</span> Register
-              tracks as Music IP Assets, define licensing terms, and receive{" "}
-              <span className="text-pale-grey">instant payments</span> from
-              licenses and remixes with automatic royalty splits.
+              tracks as Music IP Assets, define licensing terms, and record{" "}
+              <span className="text-pale-grey">ownership splits</span> for
+              licenses and remixes on-chain.
             </p>
             <p className="text-grey-300 mt-2 text-sm leading-relaxed">
-              <span className="text-primary">Layer 2 (B2C):</span> Fans stream,
-              tip artists, and purchase{" "}
-              <span className="text-pale-grey">Royalty Tokens</span> to invest
-              in songs they believe in.
+              <span className="text-primary">Layer 2 (B2C):</span> Fans discover
+              tracks and follow the{" "}
+              <span className="text-pale-grey">creative lineage</span> behind
+              every remix.
             </p>
             <p className="text-grey-400 mt-3 text-xs">
-              5-second finality. Micro-royalties that flow automatically. No
-              middlemen.
+              5-second finality. Transparent attribution. Currently a Stellar
+              Testnet prototype.
             </p>
           </div>
         </div>

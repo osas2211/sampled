@@ -19,7 +19,7 @@ export const HomeLibrary = () => {
       </div>
 
       <div className="bg-grey-800 py-4 px-5 rounded-xl">
-        <p className="text-lg mb-2">Upload and monetize a sample</p>
+        <p className="text-lg mb-2">Upload and license a sample</p>
         <p className="text-sm mb-5 text-grey-200">
           It&apos;s easy, we will help you.
         </p>

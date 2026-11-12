@@ -102,20 +102,18 @@ const SamplePage = () => {
               <p className="text-lg md:text-xl mb-4">Fun Fact:</p>
               <div className="text-grey-200 leading-[1.6]  md:max-h-[35vh] overflow-y-auto scrollbar-hide space-y-6">
                 <p className="">
-                  Sampled showcases why Stellar beats Ethereum for marketplaces:
-                  instant payments, negligible fees, and real-time settlement. I
-                  chose samples because producers feel the pain of slow payments
-                  most acutely. But this same architecture works for any digital
-                  commerce. Sampled isn't just a marketplace - it's a movement.
+                  Sampled is a Stellar Testnet prototype exploring how Soroban
+                  can model music IP: who made a sample, who remixed it, and on
+                  what licensing terms. I chose samples because ownership and
+                  attribution get lost fastest as music is flipped and reused.
                   Every interaction should feel like you're part of the culture.
-                  Getting Sampled isn't just selling a beat, it's validation.
-                  It's success. It's making it.
+                  Getting Sampled isn't just a transaction, it's validation.
                 </p>
 
                 <p>
-                  Producers own their work, set their prices, and get paid the
-                  moment someone buys their sample. Built for instant, low-cost
-                  transactions.
+                  Producers register their work, set licensing terms, and see
+                  every license recorded on-chain in seconds. All prices and
+                  balances here use test tokens with no real-world value.
                 </p>
               </div>
             </div>

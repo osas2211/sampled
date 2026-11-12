@@ -13,7 +13,7 @@ export const Home = () => {
     <div className="font-sequel relative">
       <SEO
         url="/"
-        keywords="music IP, royalty tokens, music licensing, blockchain music, Stellar, music marketplace, music NFT, artist royalties"
+        keywords="music IP, music licensing, ownership splits, Soroban, Stellar testnet, blockchain music, music rights"
       />
       <div className="overflow-x-hidden">
         <Header />

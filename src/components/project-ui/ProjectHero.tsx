@@ -59,7 +59,7 @@ const ProjectHero = () => {
               <div className="sub-col">
                 <AnimatedCopy delay={1.5}>
                   Register your music as IP assets, define licensing terms, and
-                  receive instant royalty payments with 5-second finality.
+                  record ownership splits on-chain. Live on Stellar Testnet.
                 </AnimatedCopy>
                 <div className="relative">
                   <Link to={"/explore"}>

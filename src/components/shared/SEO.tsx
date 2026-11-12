@@ -12,7 +12,7 @@ interface SEOProps {
 
 const DEFAULT_TITLE = "Sampled - Music IP Platform on Stellar Blockchain";
 const DEFAULT_DESCRIPTION =
-  "Register your music as IP assets, define licensing terms, and receive instant royalty payments. A two-layer platform connecting producers, artists, and fans on Stellar blockchain.";
+  "Register your music as IP assets, define licensing terms, and record ownership splits on-chain. A Stellar Testnet prototype for music IP registration and licensing.";
 const DEFAULT_IMAGE =
   "https://www.stellarsampled.com/assets/landing/og-image.png";
 const SITE_URL = "https://www.stellarsampled.com";

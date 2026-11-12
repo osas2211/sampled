@@ -113,9 +113,8 @@ export const HeroAlt = () => {
           <div className="max-w-[500px] space-y-10 md:space-y-10">
             <p className=" text-pale-grey tracking-wider md:text-[16px] text-sm relative hero-caption">
               A TWO-LAYER MUSIC PLATFORM HARMONIZING PRODUCERS, ARTISTS, AND
-              FANS. REGISTER YOUR MUSIC IP. DEFINE LICENSING TERMS. GET PAID
-              INSTANTLY WITH AUTOMATIC ROYALTY SPLITS. BUILT ON STELLAR
-              BLOCKCHAIN.
+              FANS. REGISTER YOUR MUSIC IP. DEFINE LICENSING TERMS. RECORD
+              OWNERSHIP SPLITS ON-CHAIN. BUILT ON STELLAR TESTNET.
             </p>
 
             <Link
@@ -174,7 +173,7 @@ export const HeroAlt = () => {
             }}
           />
           <div className="text-lg md:text-xl space-y-0 mt-2 hero-video-text">
-            <p>Music IP Assets. Royalty Tokens. Instant Payments.</p>
+            <p>Music IP Assets. Programmable Licenses. On-chain Splits.</p>
             <p>5-second finality on Stellar.</p>
           </div>
         </div>

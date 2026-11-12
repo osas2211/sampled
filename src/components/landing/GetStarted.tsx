@@ -32,7 +32,7 @@ export const GetStarted = () => {
                 <span className="bg-gradient-to-r from-primary to-orange-400 bg-clip-text text-transparent underline">
                   Sample,
                 </span>{" "}
-                move, cook, and Earn.
+                move, cook, and Create.
               </h2>
               <Link to={"/market/all"}>
                 <div className="mt-5 md:mt-12 relative cursor-pointer inline-block">

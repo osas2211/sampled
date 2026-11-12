@@ -12,6 +12,7 @@ import SamplePage from "./pages/SamplePage.tsx";
 import { MarketPlace } from "./components/explore/MarketPlace.tsx";
 import MySamplesPage from "./pages/MySamples.tsx";
 import WaitlistFormPage from "./pages/Waitlist.tsx";
+import { TestnetBanner } from "./components/shared/TestnetBanner.tsx";
 
 const AppLayout: React.FC = () => (
   <main>
@@ -63,23 +64,26 @@ const AppLayout: React.FC = () => (
 
 function App() {
   return (
-    <Routes>
-      <Route path="/" element={<Home />} />
-      <Route path="/onboard" element={<OnBoardPage />} />
-      <Route path="/waitlist" element={<WaitlistFormPage />} />
-      <Route path="/upload-sample" element={<UploadSamplePage />} />
-      <Route element={<InAppLayout />}>
-        <Route path="/explore" element={<ExplorePage />} />
-        <Route path="/my-samples" element={<MySamplesPage />} />
-        <Route path="/market/:id" element={<MarketPlace />} />
-        <Route path="/sample/:id" element={<SamplePage />} />
-      </Route>
+    <>
+      <TestnetBanner />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/onboard" element={<OnBoardPage />} />
+        <Route path="/waitlist" element={<WaitlistFormPage />} />
+        <Route path="/upload-sample" element={<UploadSamplePage />} />
+        <Route element={<InAppLayout />}>
+          <Route path="/explore" element={<ExplorePage />} />
+          <Route path="/my-samples" element={<MySamplesPage />} />
+          <Route path="/market/:id" element={<MarketPlace />} />
+          <Route path="/sample/:id" element={<SamplePage />} />
+        </Route>
 
-      <Route element={<AppLayout />}>
-        <Route path="/debug" element={<Debugger />} />
-        <Route path="/debug/:contractName" element={<Debugger />} />
-      </Route>
-    </Routes>
+        <Route element={<AppLayout />}>
+          <Route path="/debug" element={<Debugger />} />
+          <Route path="/debug/:contractName" element={<Debugger />} />
+        </Route>
+      </Routes>
+    </>
   );
 }
 

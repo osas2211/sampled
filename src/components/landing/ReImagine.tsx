@@ -66,7 +66,7 @@ export const ReImagine = () => {
                 </span>
               </p>
               <p className="relative z-[2] bg-grey-900 md:max-w-[300px] max-w-[300px] md:text-lg leading-[22px] p-5 pt-0 md:p-0">
-                5-second finality. Micro-royalties that flow automatically.
+                5-second finality. License records that settle in seconds.
               </p>
             </div>
             <div className="h-full absolute top-0 right-0 opacity-10 hidden">
@@ -86,7 +86,7 @@ export const ReImagine = () => {
                 </span>
               </p>
               <p className="relative z-[2] bg-grey-800 md:max-w-[300px] max-w-[300px] md:text-lg leading-[22px] p-5 pt-0 md:p-0">
-                Royalty Tokens let fans invest in songs they believe in.
+                Every remix traces back to its source, on-chain.
               </p>
             </div>
             <div className="h-full absolute top-0 right-0 opacity-10 hidden">

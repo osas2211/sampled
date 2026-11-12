@@ -67,10 +67,10 @@ export const About = () => {
             </p>
             <p className="">
               <span className="text-primary underline">Music IP Assets</span>,
-              define licensing terms, and receive{" "}
-              <span className="text-primary underline">instant payments</span>{" "}
-              from licenses and remixes — with automatic royalty splits to all
-              stakeholders.
+              define licensing terms, and record{" "}
+              <span className="text-primary underline">ownership splits</span>{" "}
+              for licenses and remixes — transparent attribution for every
+              stakeholder.
             </p>
           </div>
         </div>
@@ -82,10 +82,9 @@ export const About = () => {
         <h2 className="max-w-[700px] text-lg md:text-2xl mt-4 md:mt-5 leading-[1.5] top-desc-3">
           <span className="text-primary">Layer 1 (B2B):</span> Register tracks
           as Music IP Assets, define licensing terms via Programmable Music
-          Licenses, and receive instant payments from licenses and remixers.{" "}
-          <span className="text-primary">Layer 2 (B2C):</span> Fans stream, tip
-          artists, and purchase Royalty Tokens to invest in songs they believe
-          in.
+          Licenses, and sign collaboration licenses on-chain.{" "}
+          <span className="text-primary">Layer 2 (B2C):</span> Fans discover
+          tracks and follow the creative lineage behind every remix.
         </h2>
 
         <div className="mt-5 md:mt-16 flex md:flex-row flex-col gap-2 justify-between">
@@ -99,16 +98,17 @@ export const About = () => {
           <div>
             <p className="max-w-[480px] leading-[1.7] top-desc-1">
               <span className="text-primary">For Artists:</span> Programmable
-              licensing encoded on-chain. Revenue propagates upstream through
-              derivative chains. Direct fan monetization through Royalty Token
-              sales, tips, and memberships. 5-second finality means royalties
-              arrive in real-time.
+              licensing encoded on-chain. Ownership splits and attribution
+              propagate upstream through derivative chains, so every remix
+              credits its sources. 5-second finality means license records
+              settle in real-time.
             </p>
             <p className="max-w-[480px] leading-[1.7] top-desc-1 mt-3">
-              <span className="text-primary">For Fans:</span> Purchase Royalty
-              Tokens to earn from tracks you believe in. Direct support through
-              tips and memberships. Financial alignment with artist success.
-              This isn't just a marketplace — it's a movement.
+              <span className="text-primary">For Fans:</span> Explore the
+              lineage of the tracks you love and discover the producers behind
+              them. Every sample, remix, and license is transparent and
+              verifiable on-chain. This isn't just a catalogue — it's a
+              movement.
             </p>
             <Link
               to="/market/all"
