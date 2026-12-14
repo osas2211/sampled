@@ -41,5 +41,8 @@ packages/*
 !packages/.gitkeep
 
 # generated contract client imports
-src/contracts/*
-!src/contracts/util.ts
+apps/web/src/contracts/*
+!apps/web/src/contracts/util.ts
+
+# test coverage
+coverage
