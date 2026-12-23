@@ -1,8 +1,10 @@
 # Netlify Configuration for Sampled
 # https://www.stellarsampled.com
 
+# The site is the apps/web package of the pnpm workspace.
 [build]
-  command = "npm run build:seo"
+  base = "apps/web"
+  command = "pnpm run build:seo"
   publish = "dist"
 
 # Enable prerendering for SEO (Netlify's built-in prerendering)
